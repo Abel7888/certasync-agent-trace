@@ -77,30 +77,30 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Certa Systems — Accountability for AI agents" },
+      { title: "Certa Systems | AI Agent Governance & Accountability" },
       {
         name: "description",
         content:
-          "Certa creates a clear record around autonomous AI activity — agents, ownership, authority, policy, actions and evidence.",
+          "Connect AI agent identity, business authority, actions and evidence with Certa Systems.",
       },
       { name: "author", content: "Certa Systems" },
-      { property: "og:title", content: "Certa Systems — Accountability for AI agents" },
+      { property: "og:title", content: "Certa Systems | AI Agent Governance & Accountability" },
       {
         property: "og:description",
         content:
-          "Certa creates a clear record around autonomous AI activity — agents, ownership, authority, policy, actions and evidence.",
+          "Connect AI agent identity, business authority, actions and evidence with Certa Systems.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://certasync-agent-trace.lovable.app/og-certa.png" },
+      { property: "og:image", content: "https://www.certasystem.xyz/certa-social.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: "https://certasync-agent-trace.lovable.app/og-certa.png" },
+      { name: "twitter:image", content: "https://www.certasystem.xyz/certa-social.jpg" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@400;500&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap",
       },
       {
         rel: "stylesheet",
