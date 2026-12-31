@@ -1269,3 +1269,114 @@
     animation: none !important;
   }
 }
+.ce-review article {
+  display: flex;
+  gap: 20px;
+  padding: 23px 0;
+  border-top: 1px solid #34505f;
+}
+.ce-review article:first-child {
+  border: 0;
+  padding-top: 0;
+}
+.ce-review svg,
+.ce-release span {
+  color: #72ded6;
+  flex: none;
+}
+.ce-review h3,
+.ce-release strong {
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+.ce-review p,
+.ce-release p {
+  margin-top: 8px;
+  color: #c0d2dc;
+  font-size: 15px;
+}
+.ce-release {
+  scroll-margin-top: 95px;
+  border-top: 1px solid #355363;
+  margin-top: 45px;
+  padding-top: 35px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+.ce-release h3 {
+  grid-column: 1/-1;
+  font-size: 29px;
+}
+.ce-release span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.ce-release > div + div {
+  border-left: 1px solid #355363;
+  padding-left: 30px;
+}
+.ce-release > div:last-child span {
+  color: #b9cdd9;
+}
+.ce-page
+  .ce-record-content
+  :is(
+    .ce-record-note,
+    .ce-record-detail,
+    .ce-record-detail strong,
+    .ce-agent-node div span,
+    .ce-record-footer,
+    .ce-finding small,
+    .ce-record-action code
+  ) {
+  font-size: 12px;
+}
+.ce-page .ce-agent-node div strong,
+.ce-page .ce-finding strong {
+  font-size: 14px;
+}
+.ce-page .ce-record-title h2 {
+  font-size: 23px;
+}
+.ce-page .ce-record-footer svg:last-child {
+  display: none;
+}
+.ce-page .ce-hero-grid {
+  padding-block: clamp(32px, 4vw, 60px);
+}
+.ce-page .ce-section {
+  padding-block: clamp(50px, 6vw, 84px);
+}
+.ce-page .ce-heading {
+  align-items: center;
+}
+.ce-page .ce-heading h2 {
+  font-size: clamp(32px, 3.4vw, 48px);
+  text-wrap: balance;
+}
+.ce-page .ce-pillars article {
+  display: flex;
+  flex-direction: column;
+}
+.ce-page .ce-pillars ul {
+  margin-top: auto !important;
+  padding-top: 20px;
+}
+@media (max-width: 800px) {
+  .ce-release {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .ce-release > div + div {
+    border: 0;
+    padding: 0;
+  }
+  .ce-review article {
+    gap: 13px;
+  }
+}

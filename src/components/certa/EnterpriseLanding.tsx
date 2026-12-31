@@ -56,7 +56,7 @@ const examples = {
     child: "Patient services agent",
     owner: "Patient services operations",
     authority: "Appointment scheduling only",
-    action: "Access to a synthetic patient record recorded",
+    action: "Agent accessed a synthetic patient record",
     tool: "patient_records.lookup",
     finding: "Access outside configured workflow",
     context: "A fictional administrative scenario. No real patient data or clinical determination.",
@@ -83,8 +83,8 @@ const navigation = [
   ["Platform", "#platform"],
   ["How it works", "#how-it-works"],
   ["Use cases", "#solutions"],
-  ["Trust", "#security"],
-  ["Roadmap", "#roadmap"],
+  ["Security", "#security"],
+  ["Pilot program", "#pilot"],
 ] as const;
 
 function Brand() {
@@ -267,8 +267,8 @@ function Hero({ selected, setSelected }: { selected: Example; setSelected: (v: E
             <br /> <span>Prove what happened.</span>
           </h1>
           <p className="ce-lede">
-            Connect agent identity, ownership, business authority and recorded actions. Investigate
-            exceptions and preserve the evidence behind them.
+            When one AI agent hands work to another, Certa helps your team trace who acted, which
+            permissions applied at the time and where the action crossed a business rule.
           </p>
           <div className="ce-actions">
             <DemoLink />
@@ -332,14 +332,11 @@ function Platform() {
         <div className="ce-heading">
           <div>
             <p className="ce-eyebrow">The Certa platform</p>
-            <h2>
-              Visibility is the starting point.
-              <br /> Accountability is the outcome.
-            </h2>
+            <h2>What can your team verify?</h2>
           </div>
           <p>
-            Give security, risk and business teams a shared record of what an agent could do, what
-            it should do, what it actually did and what can be verified.
+            An agent may have access to a payment system and still lack authority to submit a $7,500
+            request. Certa puts both facts in the same investigation.
           </p>
         </div>
         <div className="ce-pillars">
@@ -408,10 +405,7 @@ function Walkthrough({ selected }: { selected: Example }) {
         <div className="ce-heading">
           <div>
             <p className="ce-eyebrow">How it works</p>
-            <h2>
-              From fragmented signals
-              <br /> to an accountable record.
-            </h2>
+            <h2>Follow an investigation</h2>
           </div>
           <p>
             Explore a synthetic multi-agent scenario from context and authority through
@@ -471,10 +465,7 @@ function Solutions({
         <div className="ce-heading">
           <div>
             <p className="ce-eyebrow">Industry workflows</p>
-            <h2>
-              Where AI actions
-              <br /> have real consequences.
-            </h2>
+            <h2>Choose a pilot scenario</h2>
           </div>
           <p>
             We’re starting with financial services and healthcare operations, where business
@@ -526,116 +517,84 @@ function Solutions({
 function Security() {
   return (
     <section id="security" className="ce-section ce-dark ce-trust">
-      <div className="ce-shell ce-trust-grid">
-        <div>
-          <p className="ce-eyebrow ce-teal">Security &amp; trust</p>
-          <h2>Built with clear boundaries.</h2>
-          <p>
-            Enterprise trust is earned through controls, testing and transparent evidence. Our
-            initial engagements are deliberately scoped.
-          </p>
-          <a
-            href="mailto:info@certasystem.xyz?subject=Certa%20security%20questions"
-            className="ce-secondary"
-          >
-            Discuss security with us <ArrowUpRight size={16} aria-hidden="true" />
-          </a>
-        </div>
-        <div className="ce-trust-items">
-          <article>
-            <LockKeyhole size={22} aria-hidden="true" />
-            <div>
-              <h3>Organization-scoped access</h3>
-              <p>
-                Tenant-scoped authorization and data isolation are part of the platform’s design.
-                Enterprise security and operational readiness work continues.
-              </p>
-            </div>
-          </article>
-          <article>
-            <Fingerprint size={22} aria-hidden="true" />
-            <div>
-              <h3>Evidence integrity and provenance</h3>
-              <p>
-                Keep reported, inferred and confirmed context distinguishable. A successful tool
-                call does not establish the real-world business result.
-              </p>
-            </div>
-          </article>
-          <article>
-            <ShieldCheck size={22} aria-hidden="true" />
-            <div>
-              <h3>SOC 2 preparation</h3>
-              <p>
-                We are preparing for SOC 2 and strengthening operational controls. Certa is not
-                claiming SOC 2 certification, HIPAA compliance or regulatory approval.
-              </p>
-            </div>
-          </article>
-          <article>
-            <ScanLine size={22} aria-hidden="true" />
-            <div>
-              <h3>Synthetic-data pilots</h3>
-              <p>
-                Start with fictional records and simulated systems. No production credentials,
-                actual patient data or real payments are required for the initial pilot.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-  );
-}
-function Roadmap() {
-  return (
-    <section id="roadmap" className="ce-section ce-light">
       <div className="ce-shell">
-        <div className="ce-heading">
+        <div className="ce-trust-grid">
           <div>
-            <p className="ce-eyebrow">Product direction</p>
-            <h2>
-              From accountability
-              <br /> toward trusted enforcement.
-            </h2>
+            <p className="ce-eyebrow ce-teal">Security preparation</p>
+            <h2>What stays outside the pilot?</h2>
+            <p>
+              Your production systems, credentials and customer records. We use simulated tools and
+              synthetic data to test the boundaries you define.
+            </p>
+            <a
+              className="ce-secondary"
+              href="mailto:info@certasystem.xyz?subject=Pilot%20security%20review"
+            >
+              Request a security walkthrough <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
           </div>
-          <p>
-            We are building deliberately: establish reliable governance context and evidence first,
-            then extend it toward runtime controls.
-          </p>
+          <div className="ce-review">
+            <article>
+              <LockKeyhole aria-hidden="true" />
+              <div>
+                <h3>Access and isolation</h3>
+                <p>
+                  Review how Certa scopes records to each organization and checks who can access an
+                  investigation.
+                </p>
+              </div>
+            </article>
+            <article>
+              <GitBranch aria-hidden="true" />
+              <div>
+                <h3>Changes in authority</h3>
+                <p>
+                  Change an agent’s owner or permissions after an action. Check which historical
+                  facts the available records support.
+                </p>
+              </div>
+            </article>
+            <article>
+              <Fingerprint aria-hidden="true" />
+              <div>
+                <h3>Evidence integrity</h3>
+                <p>
+                  Inspect the exported evidence, verify its integrity and identify any missing
+                  observations before drawing conclusions.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
-        <div className="ce-roadmap">
-          <article>
-            <span className="ce-roadmap-status ce-status-current">
-              <Check size={15} aria-hidden="true" /> Demonstrated foundation
+        <div className="ce-release" id="roadmap">
+          <h3>Enterprise operational readiness</h3>
+          <div>
+            <span>
+              <Check size={15} aria-hidden="true" />
+              Complete
             </span>
-            <h3>Observe, govern and prove</h3>
+            <strong>Security baseline</strong>
             <p>
-              Agent identity, ownership, historical authority, multi-agent accountability,
-              investigation and evidence review in controlled demonstrations.
+              Completed the engineering review of organization access checks, tenant isolation tests
+              and service startup checks for this release.
             </p>
-          </article>
-          <article>
-            <span className="ce-roadmap-status ce-status-progress">
-              <span /> In development
-            </span>
-            <h3>Enterprise operational readiness</h3>
+          </div>
+          <div>
+            <span>SOC 2 preparation</span>
+            <strong>Controls and evidence</strong>
             <p>
-              Strengthening access controls, credential lifecycle visibility, operational resilience
-              and security evidence; continuing SOC 2 preparation.
+              We’re documenting controls and gathering evidence for review. Certa has no SOC 2
+              report and makes no HIPAA compliance claim.
             </p>
-          </article>
-          <article>
-            <span className="ce-roadmap-status ce-status-planned">
-              <ArrowRight size={15} aria-hidden="true" /> Planned next
-            </span>
-            <h3>Runtime enforcement</h3>
+          </div>
+          <div>
+            <span>Planned</span>
+            <strong>Runtime enforcement</strong>
             <p>
-              Building toward policy decisions and enforcement at supported execution boundaries,
-              with traceable decisions and verification. Not currently available as an inline
-              blocking capability.
+              Today, Certa reviews recorded actions. Your systems continue to approve or block
+              requests.
             </p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
@@ -672,8 +631,9 @@ function Pilot() {
             <p className="ce-eyebrow">Design partners</p>
             <h2>Start with one workflow.</h2>
             <p>
-              We’re looking for teams and advisors willing to help us test meaningful governance
-              questions, challenge our assumptions and shape a useful product.
+              I’m Abel Assefa, founder of Certa Systems. Bring one workflow and a rule your team
+              cares about. I’ll walk you through a synthetic test and review the evidence and gaps
+              with you.
             </p>
             <div className="ce-actions">
               <DemoLink>Explore a complimentary pilot</DemoLink>
@@ -775,7 +735,7 @@ export function EnterpriseLanding() {
         <Walkthrough selected={selected} />
         <Solutions selected={selected} setSelected={setSelected} />
         <Security />
-        <Roadmap />
+
         <Pilot />
       </main>
       <Footer />
